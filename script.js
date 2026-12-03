@@ -1,6 +1,6 @@
 const menuData = [
   {
-    id: 9,
+    id: 1,
     name: "Spicy Chicken Kottu",
     category: "mains",
     price: 1200,
