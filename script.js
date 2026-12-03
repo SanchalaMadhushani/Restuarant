@@ -44,7 +44,7 @@ const menuData = [
     name: "Iced Caramel Espresso",
     category: "drinks",
     price: 750,
-    image: "Image/Cofe.jpg",
+    image: "Image/cofe.jpg",
     description: "Double-shot espresso shaken over ice with cold milk and caramel drizzle."
   }
 ];
