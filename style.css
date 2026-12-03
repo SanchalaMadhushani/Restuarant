@@ -384,6 +384,33 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
+.table-input-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.table-input-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.table-input-group input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.table-input-group input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
 .cart-footer {
   display: flex;
   justify-content: space-between;
